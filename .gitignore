@@ -16,3 +16,4 @@ dist/
 
 # Logs
 npm-debug.log*
+hrms.db
